@@ -1,0 +1,12 @@
+{
+  "name": "aws-course-demo",
+  "version": "1.0.0",
+  "description": "Tiny Express server for the AWS from Scratch course",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
